@@ -1,0 +1,56 @@
+# Publication records rendered by publications.md.
+# `repo` is an internal tracking field (GitHub repository name); it is never rendered.
+# `code_url` is the public code link that appears on the site.
+- id: sepsis-weak-supervision
+  title: Early Sepsis Onset Detection from Nursing Notes with Weak Supervision
+  venue: AMIA 2023
+  year: 2023
+  status: published
+  camera_ready_due: null
+  repo: sepsis-note-tagger
+  code_url: null
+
+- id: discharge-readability
+  title: Readability of Large Language Model Generated Discharge Instructions for Low-Literacy Patients
+  venue: Under review
+  year: 2024
+  status: under_review
+  camera_ready_due: null
+  repo: discharge-readability
+  code_url: null
+
+- id: readmission-risk
+  title: Calibrated Readmission Risk Models for Underserved Patient Populations
+  venue: Under review
+  year: 2025
+  status: under_review
+  camera_ready_due: null
+  repo: readmission-risk-models
+  code_url: null
+
+- id: triage-dialogue
+  title: Triage Dialogue Summarization with Clinician-in-the-Loop Feedback
+  venue: Preprint
+  year: 2025
+  status: preprint
+  camera_ready_due: null
+  repo: null
+  code_url: null
+
+- id: note-deid
+  title: De-identification of Clinical Notes under Distribution Shift
+  venue: Under review
+  year: 2025
+  status: under_review
+  camera_ready_due: null
+  repo: note-deid
+  code_url: null
+
+- id: symptom-triage-llm
+  title: "Symptom Triage Accuracy of Open-Weight Language Models: A Benchmark Study"
+  venue: JAMIA 2025
+  year: 2025
+  status: published
+  camera_ready_due: null
+  repo: symptom-triage-bench
+  code_url: null

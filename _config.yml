@@ -1,0 +1,10 @@
+title: Bennett Lab
+description: Applied Clinical Language Technology Lab, Ridgeway University
+author: Timothy Bennett
+baseurl: ""
+url: ""
+markdown: kramdown
+theme: minima
+exclude:
+  - reports
+  - README.md
