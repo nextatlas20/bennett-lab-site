@@ -8,32 +8,32 @@
   status: published
   camera_ready_due: null
   repo: sepsis-note-tagger
-  code_url: null
+  code_url: https://github.com/nextatlas20/sepsis-note-tagger
 
 - id: discharge-readability
   title: Readability of Large Language Model Generated Discharge Instructions for Low-Literacy Patients
-  venue: Under review
+  venue: CHIL 2026
   year: 2024
-  status: under_review
-  camera_ready_due: null
+  status: accepted
+  camera_ready_due: 2026-05-01
   repo: discharge-readability
   code_url: null
 
 - id: readmission-risk
   title: Calibrated Readmission Risk Models for Underserved Patient Populations
-  venue: Under review
+  venue: AMIA 2026
   year: 2025
-  status: under_review
-  camera_ready_due: null
+  status: accepted
+  camera_ready_due: 2026-08-14
   repo: readmission-risk-models
-  code_url: null
+  code_url: https://github.com/nextatlas20/readmission-risk-models
 
 - id: triage-dialogue
   title: Triage Dialogue Summarization with Clinician-in-the-Loop Feedback
-  venue: Preprint
+  venue: CL4Health 2026
   year: 2025
-  status: preprint
-  camera_ready_due: null
+  status: accepted
+  camera_ready_due: 2026-03-16
   repo: null
   code_url: null
 
@@ -53,4 +53,4 @@
   status: published
   camera_ready_due: null
   repo: symptom-triage-bench
-  code_url: null
+  code_url: https://github.com/nextatlas20/symptom-triage-bench
